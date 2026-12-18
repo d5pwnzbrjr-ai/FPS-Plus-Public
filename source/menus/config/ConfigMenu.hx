@@ -104,6 +104,7 @@ class ConfigMenu extends FlxUIStateExt
 	final comboTypes:Array<String> = ["world", "hud", "off"];
 	var downValue:Bool;
 	var glowValue:Bool;
+	var autoplayValue:Bool;
 	var randomTapValue:Int;
 	final randomTapTypes:Array<String> = ["never", "not singing", "always"];
 	var framerateValue:Int;
@@ -672,6 +673,7 @@ class ConfigMenu extends FlxUIStateExt
 		Config.healthDrainMultiplier = healthDrainValue / 10.0;
 		Config.comboType = comboValue;
 		Config.downscroll = downValue;
+		Config.autoplay = autoplayValue;
 		Config.noteGlow = glowValue;
 		Config.ghostTapType = randomTapValue;
 		Config.framerate = Config.ALLOWED_FRAMERATE_VALUES[framerateValue];
@@ -749,7 +751,8 @@ class ConfigMenu extends FlxUIStateExt
 		healthDrainValue = Std.int(Config.healthDrainMultiplier * 10);
 		comboValue = Config.comboType;
 		downValue = Config.downscroll;
-		glowValue = Config.noteGlow;
+    	autoplayValue = Config.autoplay;
+        glowValue = Config.noteGlow;
 		randomTapValue = Config.ghostTapType;
 		dimValue = Config.bgDim;
 		noteSplashValue = Config.noteSplashType;
