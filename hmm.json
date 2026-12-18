@@ -1,6 +1,13 @@
 {
 	"dependencies": [
 		{
+			"name": "android-manager",
+			"type": "git",
+			"dir": null,
+			"ref": "main",
+			"url": "https://github.com/BrenninhoTools/android-manager"
+		},
+		{
 			"name": "compiletime",
 			"type": "haxelib",
 			"version": "2.8.0"
@@ -46,7 +53,7 @@
 		{
 			"name": "grig.audio",
 			"type": "git",
-			"dir": "src",
+			"dir": null,
 			"ref": "6409f3c6d1b4c52176813d3ede86c0d34e8af2c1",
 			"url": "https://github.com/FunkinCrew/grig.audio"
 		},
@@ -59,7 +66,7 @@
 			"name": "hxcpp",
 			"type": "git",
 			"dir": null,
-			"ref": "0a1a442fd058e5dc48c726904d3e473f4082039d",
+			"ref": "8be3d0fbc0303d85448bf7e7519489f0566125e2",
 			"url": "https://github.com/FunkinCrew/hxcpp"
 		},
 		{
@@ -122,6 +129,11 @@
 			"dir": null,
 			"ref": "bdb191fe7cf745c02a980749906dbf22719e200b",
 			"url": "https://github.com/fponticelli/thx.semver"
+		},
+		{
+			"name": "tink_core",
+			"type": "haxelib",
+			"version": "1.26.0"
 		}
 	]
 }
