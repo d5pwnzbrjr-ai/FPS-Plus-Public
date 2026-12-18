@@ -44,6 +44,7 @@ class Config
 	@configParam("tabOutPause")				public static var tabOutPause:Bool = true;
 	@configParam("volume")					public static var volume:Float = 1;
 	@configParam("muted")					public static var muted:Bool = false;
+	@configParam("autoplay")				public static var autoplay:Bool = false;
 
 	#if UPDATE_CHECKING @configParam("checkForUpdates") public static var checkForUpdates:Bool = true; #end
 
